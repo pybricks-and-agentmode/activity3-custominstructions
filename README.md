@@ -1,3 +1,15 @@
+# Activity 3
+
+The purpose of this Activity is to learn about Custom instructions for GitHub Copilot.
+
+- Test that you can upload the `robot_blink.py` script to your Pybricks hub and run it.
+
+- Delete the `robot_blink.py` file when you are done. (to prevent Copilot from cheating ;) )
+
+- Open a new chat window and paste this prompt: ```Create a small sample program that moves the robots arms and hips and run it on the Spike Prime hub``` make sure "Agent" is selected
+
+- When/if successful, review the custom instructions file in `.github/copilot-instructions.md` and make any needed adjustments.
+
 # Quickly get started with Pybricks
 
 Create a new virtual environment, install the dependencies from `requirements.txt`, and open thefolder in VS Code.
